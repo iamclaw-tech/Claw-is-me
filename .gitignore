@@ -1,0 +1,6 @@
+# Ignore everything hidden
+.*
+!.gitignore
+
+# Ignore node_modules
+node_modules/
